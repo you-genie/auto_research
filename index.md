@@ -39,6 +39,7 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 
 | 날짜 | 제목 |
 |------|------|
+| 2026-11-03 | [Pain Axis & Emotion Concepts: LLM 정서·고통 표현 리서치](2026-11-03-pain-axis-emotion-concepts/pain-axis-emotion-concepts-blog) |
 | 2026-07-24 | [현대 에이전트 SDK 전면 비교 (2026): LangGraph·OpenAI·Claude Agent SDK부터 13개 프레임워크까지](2026-07-24-agent-sdk-comparison/agent-sdk-comparison-blog) |
 | 2026-07-09 | [Agent-to-Agent(A2A) 통합 리서치: '그냥 agent를 tool처럼 부르는 것'과 진짜 A2A는 무엇이 다른가](2026-07-09-agent-to-agent/agent-to-agent-blog) |
 | 2026-07-09 | [ICML 2026 완전 정리: 논문 경향성 분석·카테고리별 트렌드·한국 기관 큐레이션](2026-07-09-icml-2026/icml-2026-blog) |
