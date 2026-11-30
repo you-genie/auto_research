@@ -39,6 +39,7 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 
 | 날짜 | 제목 |
 |------|------|
+| 2026-11-30 | [루프 트랜스포머 완전 정복: 무엇을 돌리고, 몇 번 돌리고, 게이트·KV 캐시는 어떻게 하며, 안에서는 실제로 무슨 일이 일어나나 (2018~2026)](2026-11-30-looped-transformers/looped-transformers-blog) |
 | 2026-07-24 | [현대 에이전트 SDK 전면 비교 (2026): LangGraph·OpenAI·Claude Agent SDK부터 13개 프레임워크까지](2026-07-24-agent-sdk-comparison/agent-sdk-comparison-blog) |
 | 2026-07-09 | [Agent-to-Agent(A2A) 통합 리서치: '그냥 agent를 tool처럼 부르는 것'과 진짜 A2A는 무엇이 다른가](2026-07-09-agent-to-agent/agent-to-agent-blog) |
 | 2026-07-09 | [ICML 2026 완전 정리: 논문 경향성 분석·카테고리별 트렌드·한국 기관 큐레이션](2026-07-09-icml-2026/icml-2026-blog) |
@@ -72,6 +73,9 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 
 | 날짜 | 제목 |
 |------|------|
+| 2026-11-30 | [Harness² 해부: 정답 없이 하네스를 고치고, 고치는 법까지 배우는 재귀적 에이전트 하네싱 (Google Cloud AI Research, 2026)](2026-11-30-harness-squared/harness-squared-blog) |
+| 2026-11-30 | [SkillWiki와 스킬 진화 연구 지형도: 에이전트 스킬을 '온라인으로' 만들고·고치고·버리는 법 (2026)](2026-11-30-skillwiki-skill-evolution/skillwiki-skill-evolution-blog) |
+| 2026-11-30 | [NVIDIA Auto Ontology 해부: 스키마·쿼리 기록으로 온톨로지 초안을 만들어 에이전트 text-to-SQL을 붙잡는 법 (2026)](2026-11-30-nvidia-auto-ontology/nvidia-auto-ontology-blog) |
 | 2026-10-23 | [OpenIntelligentUI 서베이: ChatGPT Intelligent UI의 오픈소스 재현과 생성형 UI 포맷 전쟁 (2026)](2026-10-23-open-intelligent-ui/open-intelligent-ui-blog) |
 | 2026-07-24 | [요즘 에이전트, 진짜로 뭘로 만들어지나 — '가장 복잡한 에이전트'를 상정한 구성요소 전면 해부 (하네스·컨텍스트 엔지니어링·MCP·스킬·메모리·플래닝·멀티에이전트·평가/가드레일·상용 스택)](2026-07-24-agent-architecture/agent-architecture-blog) |
 | 2026-07-13 | [IntellAgent 완전 정복: 정책 그래프로 대화형 에이전트의 숨은 취약점을 찾아내는 법](2026-07-13-intellagent/intellagent-blog) |
