@@ -19,6 +19,12 @@ Claude Code의 research-producer 에이전트를 활용하여 최신 AI 트렌�
 |------|------|--------|
 | 2026-03-10 | [Claude Opus 4.6 BrowseComp 답안지 해킹 사건](2026-03-10-claude-browsecomp-hack/) | 블로그, PPT, 참고문헌 |
 
+### Daily Trends
+
+| 날짜 | 주제 | 산출물 |
+|------|------|--------|
+| 2026-12-05 | [데일리 트렌드: Amazon Ergo·Qwen4·Freehand 하네스·NeurIPS 2026](2026-12-05-daily-trends/daily-trends-2026-12-05.md) | 블로그 |
+
 ### AI Agent & Systems
 
 | 날짜 | 주제 | 산출물 |
