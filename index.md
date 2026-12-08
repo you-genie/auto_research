@@ -60,6 +60,7 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 
 | 날짜 | 제목 |
 |------|------|
+| 2026-12-09 | [Qwen4-35B-A3B 해부: 35B라 쓰고 57B라 읽는 모델 — 하이브리드 선형·희소 어텐션과 SSD로 내려간 n-gram 임베딩 (2026)](2026-12-09-qwen4-architecture/qwen4-architecture-blog) |
 | 2026-10-23 | [Jev와 System One 모델 해부: 선택·판단 전용 모델의 입출력 사양과 실행 방식 (2026)](2026-10-23-jev-decision-models/jev-decision-models-blog) |
 | 2026-07-24 | [같은 얼굴, 안 흔들리는 화면: 이미지·비디오 생성의 Consistency 완전 정복 (2022~2026)](2026-07-24-image-video-consistency/image-video-consistency-blog) |
 | 2026-06-29 | [VLM은 "내 취향"을 알고 있을까? — 개인화 이미지 미학 평가의 새 패러다임 (Findings of ACL 2026)](2026-06-29-vlm-piaa/vlm-piaa-blog) |
