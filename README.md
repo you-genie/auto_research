@@ -35,6 +35,7 @@ Claude Code의 research-producer 에이전트를 활용하여 최신 AI 트렌�
 
 | 날짜 | 주제 | 산출물 |
 |------|------|--------|
+| 2026-12-09 | [Qwen4-35B-A3B 해부: 하이브리드 선형·희소 어텐션과 SSD로 내려간 n-gram 임베딩 (2026)](2026-12-09-qwen4-architecture/) | 블로그, PPT, 참고문헌 |
 | 2026-11-30 | [루프 트랜스포머 완전 정복 (무엇을 루프/반복 횟수/게이트/KV 캐시/효율화/내부 표현 변화)](2026-11-30-looped-transformers/) | 블로그, 참고문헌 |
 | 2026-10-23 | [Jev와 System One 모델 해부: 선택·판단 전용 모델의 입출력 사양과 실행 방식 (2026)](2026-10-23-jev-decision-models/) | 블로그, PPT, 참고문헌 |
 | 2026-07-24 | [이미지·비디오 생성의 Consistency 완전 정복 (DreamBooth·IP-Adapter·ConsiStory / AnimateDiff·Sora·DiT / Consistency Models 구분)](2026-07-24-image-video-consistency/) | 블로그, 참고문헌 |

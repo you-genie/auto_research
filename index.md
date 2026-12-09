@@ -40,6 +40,7 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 | 날짜 | 제목 |
 |------|------|
 | 2026-11-30 | [루프 트랜스포머 완전 정복: 무엇을 돌리고, 몇 번 돌리고, 게이트·KV 캐시는 어떻게 하며, 안에서는 실제로 무슨 일이 일어나나 (2018~2026)](2026-11-30-looped-transformers/looped-transformers-blog) |
+| 2026-11-03 | [Pain Axis & Emotion Concepts: LLM 정서·고통 표현 리서치](2026-11-03-pain-axis-emotion-concepts/pain-axis-emotion-concepts-blog) |
 | 2026-07-24 | [현대 에이전트 SDK 전면 비교 (2026): LangGraph·OpenAI·Claude Agent SDK부터 13개 프레임워크까지](2026-07-24-agent-sdk-comparison/agent-sdk-comparison-blog) |
 | 2026-07-09 | [Agent-to-Agent(A2A) 통합 리서치: '그냥 agent를 tool처럼 부르는 것'과 진짜 A2A는 무엇이 다른가](2026-07-09-agent-to-agent/agent-to-agent-blog) |
 | 2026-07-09 | [ICML 2026 완전 정리: 논문 경향성 분석·카테고리별 트렌드·한국 기관 큐레이션](2026-07-09-icml-2026/icml-2026-blog) |
@@ -60,6 +61,7 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 
 | 날짜 | 제목 |
 |------|------|
+| 2026-12-09 | [Qwen4-35B-A3B 해부: 35B라 쓰고 57B라 읽는 모델 — 하이브리드 선형·희소 어텐션과 SSD로 내려간 n-gram 임베딩 (2026)](2026-12-09-qwen4-architecture/qwen4-architecture-blog) |
 | 2026-10-23 | [Jev와 System One 모델 해부: 선택·판단 전용 모델의 입출력 사양과 실행 방식 (2026)](2026-10-23-jev-decision-models/jev-decision-models-blog) |
 | 2026-07-24 | [같은 얼굴, 안 흔들리는 화면: 이미지·비디오 생성의 Consistency 완전 정복 (2022~2026)](2026-07-24-image-video-consistency/image-video-consistency-blog) |
 | 2026-06-29 | [VLM은 "내 취향"을 알고 있을까? — 개인화 이미지 미학 평가의 새 패러다임 (Findings of ACL 2026)](2026-06-29-vlm-piaa/vlm-piaa-blog) |
