@@ -75,6 +75,7 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 
 | 날짜 | 제목 |
 |------|------|
+| 2026-12-09 | [모바일 폰을 조작하는 AI 에이전트 지형도: Playwright for Mobile부터 OEM 폰 에이전트·전화 대행 앱·벤치마크까지 (2026)](2026-12-09-mobile-agents/mobile-agents-blog) |
 | 2026-11-30 | [Harness² 해부: 정답 없이 하네스를 고치고, 고치는 법까지 배우는 재귀적 에이전트 하네싱 (Google Cloud AI Research, 2026)](2026-11-30-harness-squared/harness-squared-blog) |
 | 2026-11-30 | [SkillWiki와 스킬 진화 연구 지형도: 에이전트 스킬을 '온라인으로' 만들고·고치고·버리는 법 (2026)](2026-11-30-skillwiki-skill-evolution/skillwiki-skill-evolution-blog) |
 | 2026-11-30 | [NVIDIA Auto Ontology 해부: 스키마·쿼리 기록으로 온톨로지 초안을 만들어 에이전트 text-to-SQL을 붙잡는 법 (2026)](2026-11-30-nvidia-auto-ontology/nvidia-auto-ontology-blog) |

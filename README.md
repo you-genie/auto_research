@@ -23,6 +23,7 @@ Claude Code의 research-producer 에이전트를 활용하여 최신 AI 트렌�
 
 | 날짜 | 주제 | 산출물 |
 |------|------|--------|
+| 2026-12-09 | [모바일 폰을 조작하는 AI 에이전트 지형도 (Mobilewright/mobile-mcp/Appium/AutoGLM/전화 대행 앱/AndroidWorld·MobileWorld)](2026-12-09-mobile-agents/) | 블로그, PPT, 참고문헌 |
 | 2026-11-30 | [Harness² 해부: 정답 없이 하네스를 고치고, 고치는 법까지 배우는 재귀적 에이전트 하네싱 (Propose–Probe–Compose / 개선 하네스 라이브러리)](2026-11-30-harness-squared/) | 블로그, 참고문헌 |
 | 2026-11-30 | [SkillWiki와 스킬 진화 연구 지형도 (SkillWiki/WikiSkill/Skill-V/SelfEvoSkill/EASE/SkillRL/SkillsVote)](2026-11-30-skillwiki-skill-evolution/) | 블로그, 참고문헌 |
 | 2026-11-30 | [NVIDIA Auto Ontology 해부: 온톨로지 기반 시맨틱 레이어로 에이전트 text-to-SQL 정확도 붙잡기](2026-11-30-nvidia-auto-ontology/) | 블로그, 참고문헌 |
