@@ -123,6 +123,7 @@ AI Python 개발자로, 빠르게 변화하는 AI 생태계의 최신 트렌드�
 
 | 날짜 | 제목 |
 |------|------|
+| 2026-12-15 | [Rust 완전 해부: 소유권·빌림·수명부터 커널·파이썬 백엔드·웹까지 — 언어와 생태계 서베이 (2026)](2026-12-15-rust-survey/rust-survey-blog) |
 | 2026-03-24 | [Torchcode: PyTorch 인터뷰 준비 플랫폼 종합 리서치](research-reports/torchcode-2026-03-24) |
 | 2026-03-18 | [한글 프로그래밍 언어 종합 리서치](research-reports/korean-programming-languages-2026-03-18) |
 

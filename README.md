@@ -45,6 +45,7 @@ Claude Code의 research-producer 에이전트를 활용하여 최신 AI 트렌�
 
 | 날짜 | 주제 | 산출물 |
 |------|------|--------|
+| 2026-12-15 | [Rust 완전 해부: 언어 자체(소유권/빌림/수명/타입/async/cargo)와 생태계(커널/브라우저/CLI/웹/WASM/블록체인/파이썬 백엔드/기업 채택) 서베이](2026-12-15-rust-survey/) | 블로그, PPT, 참고문헌 |
 | 2026-07-15 | [Svelte 가이드 101: 온보딩 클래스 (Svelte 5 Runes/컴포넌트/SvelteKit 라우팅/데이터 로딩)](2026-07-15-svelte-guide-101/) | 블로그, PPT, 참고문헌 |
 | 2026-07-15 | [피그마 가이드 101: 온보딩 클래스 (인터페이스/Auto Layout/컴포넌트/변수/프로토타입/Dev Mode)](2026-07-15-figma-guide-101/) | 블로그, PPT, 참고문헌 |
 | 2026-07-15 | [프론트엔드 프레임워크 비교 & 개발 가이드 (React/Vue/Angular/Svelte + 주의점 + 코드 스타일)](2026-07-15-fe-framework-guide/) | 블로그, PPT, 참고문헌 |
